@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-tr="Ürünler | MarbleExport" data-en="Products | MarbleExport">Ürünler | MarbleExport</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        /* Ürünler Sayfasına Özel Stiller */
+        .page-header {
+            background: linear-gradient(rgba(26, 26, 46, 0.8), rgba(26, 26, 46, 0.8)), url('https://picsum.photos/1920/500?random=5') no-repeat center center/cover;
+            padding: 150px 0 80px;
+            text-align: center;
+            color: var(--white);
+            margin-top: 67px;
+        }
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            color: var(--accent);
+        }
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .product-card-full {
+            background: var(--white);
+            border: 1px solid #eee;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+        }
+        .product-card-full:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .product-image-container {
+            height: 250px;
+            background: #ccc;
+            overflow: hidden;
+            /* Placeholder: Görsel adını gösterir */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--primary);
+            text-shadow: 0 0 5px rgba(255, 255, 255, 0.8);
+        }
+        .product-card-info {
+            padding: 1.5rem;
+        }
+        .product-card-info h3 {
+            color: var(--primary);
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+        .product-card-info p {
+            color: #666;
+            margin-bottom: 1rem;
+            min-height: 40px;
+        }
+        .product-card-info a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            transition: color 0.3s;
+        }
+        .product-card-info a:hover {
+            color: var(--accent-dark);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container container">
+            <a href="index.html" class="logo">Marble<span>Export</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a></li>
+                <li><a href="about.html" data-tr="Hakkımızda" data-en="About">Hakkımızda</a></li>
+                <li><a href="products.html" class="active" data-tr="Ürünler" data-en="Products">Ürünler</a></li>
+                <li><a href="contact.html" data-tr="İletişim" data-en="Contact">İletişim</a></li>
+                <li><button class="lang-switch" onclick="toggleLanguage()">EN</button></li>
+            </ul>
+            <button class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <h1 data-tr="Ürün Kataloğu" data-en="Product Catalogue">Ürün Kataloğu</h1>
+    </section>
+
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title" data-tr="Mermer ve Doğal Taş Çeşitleri" data-en="Marble and Natural Stone Varieties">Mermer ve Doğal Taş Çeşitleri</h2>
+            <p class="section-subtitle" data-tr="Projeleriniz için en iyi Türk ve ithal taşlar" data-en="The best Turkish and imported stones for your projects">Projeleriniz için en iyi Türk ve ithal taşlar</p>
+            
+            <div class="products-grid">
+                <div class="product-card-full">
+                    <div class="product-image-container" style="background: url('https://picsum.photos/400/250?random=6') no-repeat center center/cover;">
+                        <span data-tr="Afyon Beyaz Mermer" data-en="Afyon White Marble">Afyon Beyaz Mermer</span>
+                    </div>
+                    <div class="product-card-info">
+                        <h3 data-tr="Beyaz Mermer" data-en="White Marble">Beyaz Mermer</h3>
+                        <p data-tr="Lüks ve şık görünümlü, az damarlı beyaz mermerler." data-en="Luxurious and elegant, low-vein white marbles.">Lüks ve şık görünümlü, az damarlı beyaz mermerler.</p>
+                        <a href="contact.html" data-tr="Detaylı İncele →" data-en="View Details →">Detaylı İncele →</a>
+                    </div>
+                </div>
+
+                 <div class="product-card-full">
+                    <div class="product-image-container" style="background: url('https://picsum.photos/400/250?random=7') no-repeat center center/cover;">
+                        <span data-tr="Adana Gri Mermer" data-en="Adana Grey Marble">Adana Gri Mermer</span>
+                    </div>
+                    <div class="product-card-info">
+                        <h3 data-tr="Gri Mermer" data-en="Grey Marble">Gri Mermer</h3>
+                        <p data-tr="Modern mimarinin vazgeçilmezi olan şık ve dayanıklı gri tonları." data-en="Elegant and durable grey tones, essential for modern architecture.">Modern mimarinin vazgeçilmezi olan şık ve dayanıklı gri tonları.</p>
+                        <a href="contact.html" data-tr="Detaylı İncele →" data-en="View Details →">Detaylı İncele →</a>
+                    </div>
+                </div>
+
+                <div class="product-card-full">
+                    <div class="product-image-container" style="background: url('https://picsum.photos/400/250?random=8') no-repeat center center/cover;">
+                        <span data-tr="Taurus Siyah" data-en="Taurus Black">Taurus Siyah</span>
+                    </div>
+                    <div class="product-card-info">
+                        <h3 data-tr="Siyah Mermer" data-en="Black Marble">Siyah Mermer</h3>
+                        <p data-tr="Koyu renkli, derin ve dramatik bir atmosfer yaratan mermerler." data-en="Dark-colored marbles that create a deep and dramatic atmosphere.">Koyu renkli, derin ve dramatik bir atmosfer yaratan mermerler.</p>
+                        <a href="contact.html" data-tr="Detaylı İncele →" data-en="View Details →">Detaylı İncele →</a>
+                    </div>
+                </div>
+                
+                <div class="product-card-full">
+                    <div class="product-image-container" style="background: url('https://picsum.photos/400/250?random=9') no-repeat center center/cover;">
+                        <span data-tr="Klasik Traverten" data-en="Classic Travertine">Klasik Traverten</span>
+                    </div>
+                    <div class="product-card-info">
+                        <h3 data-tr="Traverten" data-en="Travertine">Traverten</h3>
+                        <p data-tr="Doğal dokusu ve sıcak renkleriyle iç ve dış mekanlara uygun." data-en="Suitable for indoor and outdoor spaces with its natural texture and warm colors.">Doğal dokusu ve sıcak renkleriyle iç ve dış mekanlara uygun.</p>
+                        <a href="contact.html" data-tr="Detaylı İncele →" data-en="View Details →">Detaylı İncele →</a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <div style="text-align: center; padding: 20px; background: var(--primary); color: var(--text-light); border-top: 5px solid var(--accent-dark);">
+        [Footer kodu index.html ile aynıdır - Lütfen Kopyalayınız]
+    </div>
+
+    <script>[index.html'deki JavaScript kodunu buraya yapıştırın.]</script>
+</body>
+</html>

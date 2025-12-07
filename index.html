@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-tr="Ana Sayfa | MarbleExport" data-en="Home | MarbleExport">Ana Sayfa | MarbleExport</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        /* Ana Sayfaya Özel Stiller */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://picsum.photos/1920/1080?random=1') no-repeat center center/cover;
+            padding: 200px 2rem 150px;
+            text-align: center;
+            color: var(--white);
+            margin-top: 67px; /* Header yüksekliği */
+        }
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            opacity: 0.9;
+        }
+        /* About ve diğer section'lar için basit stil (detayları about.html'de göreceksiniz) */
+        #about {
+            background: var(--light);
+        }
+        /* Products (Katalog görünümü) */
+        #products {
+            background: var(--white);
+        }
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .product-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+            text-align: center;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(233, 69, 96, 0.2);
+        }
+        .product-card i {
+            font-size: 3rem;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+        .product-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container container">
+            <a href="index.html" class="logo">Marble<span>Export</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a></li>
+                <li><a href="about.html" data-tr="Hakkımızda" data-en="About">Hakkımızda</a></li>
+                <li><a href="products.html" data-tr="Ürünler" data-en="Products">Ürünler</a></li>
+                <li><a href="contact.html" data-tr="İletişim" data-en="Contact">İletişim</a></li>
+                <li><button class="lang-switch" onclick="toggleLanguage()">EN</button></li>
+            </ul>
+            <button class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 data-tr="Türkiye'nin Doğal Taşları, Dünyanın Projeleri" data-en="Turkish Natural Stones for World's Projects">Türkiye'nin Doğal Taşları, Dünyanın Projeleri</h1>
+            <p data-tr="Sadece en iyisini ihraç ediyoruz. Yüksek kalite, rekabetçi fiyatlar ve global lojistik çözümleri." 
+               data-en="We only export the best. High quality, competitive pricing, and global logistics solutions.">
+               Sadece en iyisini ihraç ediyoruz. Yüksek kalite, rekabetçi fiyatlar ve global lojistik çözümleri.
+            </p>
+            <a href="products.html" class="btn" data-tr="Ürünleri Keşfet" data-en="Discover Products">Ürünleri Keşfet</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-tr="Neden MarbleExport?" data-en="Why MarbleExport?">Neden MarbleExport?</h2>
+            <p class="section-subtitle" data-tr="Mermer ticaretinde 20 yıllık güven ve uzmanlık" data-en="20 years of trust and expertise in marble trade">Mermer ticaretinde 20 yıllık güven ve uzmanlık</p>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3 data-tr="Garantili Kalite" data-en="Guaranteed Quality">Garantili Kalite</h3>
+                    <p data-tr="Tüm ürünlerimiz uluslararası kalite standartlarına uygundur." data-en="All our products comply with international quality standards.">Tüm ürünlerimiz uluslararası kalite standartlarına uygundur.</p>
+                </div>
+                <div class="product-card">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3 data-tr="Global Lojistik" data-en="Global Logistics">Global Lojistik</h3>
+                    <p data-tr="Deniz, hava ve kara yoluyla hızlı ve güvenli teslimat garantisi." data-en="Fast and safe delivery guarantee via sea, air, and land.">Deniz, hava ve kara yoluyla hızlı ve güvenli teslimat garantisi.</p>
+                </div>
+                <div class="product-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3 data-tr="Rekabetçi Fiyat" data-en="Competitive Price">Rekabetçi Fiyat</h3>
+                    <p data-tr="Doğrudan üreticiden alım yaparak en iyi fiyatı sunuyoruz." data-en="We offer the best price by purchasing directly from the manufacturer.">Doğrudan üreticiden alım yaparak en iyi fiyatı sunuyoruz.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                 <a href="about.html" class="btn" data-tr="Detaylı Bilgi" data-en="More Details">Detaylı Bilgi</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-info">
+                    <a href="index.html" class="logo">Marble<span>Export</span></a>
+                    <p data-tr="MarbleExport, mermer ve doğal taş ihracatında 20 yılı aşkın tecrübeyle global projelere hizmet vermektedir. Kalite ve güven odaklı çalışıyoruz." 
+                       data-en="MarbleExport serves global projects with over 20 years of experience in marble and natural stone export. We focus on quality and trust.">
+                       MarbleExport, mermer ve doğal taş ihracatında 20 yılı aşkın tecrübeyle global projelere hizmet vermektedir. Kalite ve güven odaklı çalışıyoruz.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-tr="Hızlı Bağlantılar" data-en="Quick Links">Hızlı Bağlantılar</h4>
+                    <ul>
+                        <li><a href="index.html" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a></li>
+                        <li><a href="about.html" data-tr="Hakkımızda" data-en="About">Hakkımızda</a></li>
+                        <li><a href="products.html" data-tr="Ürünler" data-en="Products">Ürünler</a></li>
+                        <li><a href="contact.html" data-tr="İletişim" data-en="Contact">İletişim</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-tr="Uzmanlık Alanlarımız" data-en="Our Expertise">Uzmanlık Alanlarımız</h4>
+                    <ul>
+                        <li data-tr="Proje Danışmanlığı" data-en="Project Consulting">Proje Danışmanlığı</li>
+                        <li data-tr="Uluslararası Lojistik" data-en="International Logistics">Uluslararası Lojistik</li>
+                        <li data-tr="Özel Kesim ve İşleme" data-en="Custom Cutting & Processing">Özel Kesim ve İşleme</li>
+                        <li data-tr="Kalite Kontrol" data-en="Quality Control">Kalite Kontrol</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col footer-contact">
+                    <h4 data-tr="Bize Ulaşın" data-en="Contact Us">Bize Ulaşın</h4>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p data-tr="Afyon OSB, Mermer Cad. No:123, Türkiye" 
+                           data-en="Afyon OIZ, Marble St. No:123, Turkey">
+                           Afyon OSB, Mermer Cad. No:123, Türkiye
+                        </p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <p>+90 (272) 123 45 67</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>info@marbleexport.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="far fa-clock"></i>
+                        <p data-tr="Pazartesi - Cuma: 08:00 - 18:00" data-en="Monday - Friday: 08:00 - 18:00">Pazartesi - Cuma: 08:00 - 18:00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-tr="&copy; 2024 MarbleExport. Tüm hakları saklıdır. | Tasarım ve Geliştirme" 
+                   data-en="&copy; 2024 MarbleExport. All rights reserved. | Design and Development">
+                   &copy; 2024 MarbleExport. Tüm hakları saklıdır. | Tasarım ve Geliştirme
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let currentLang = 'tr';
+
+        function updateHtmlLang() {
+            document.documentElement.lang = currentLang;
+        }
+        
+        // Bu fonksiyon, HTML içeriğini, buton metnini ve title'ı günceller.
+        function toggleLanguage() {
+            currentLang = currentLang === 'tr' ? 'en' : 'tr';
+            updateHtmlLang();
+
+            const langButton = document.querySelector('.lang-switch');
+            langButton.textContent = currentLang === 'tr' ? 'EN' : 'TR';
+            
+            // Title güncelleme
+            const titleElement = document.querySelector('title');
+            if(titleElement && titleElement.hasAttribute('data-' + currentLang)) {
+                titleElement.textContent = titleElement.getAttribute('data-' + currentLang);
+            }
+
+
+            document.querySelectorAll('[data-tr], [data-en]').forEach(element => {
+                const translation = element.getAttribute('data-' + currentLang);
+                if (translation) {
+                    // Input ve textarea için placeholder güncellemesi
+                    if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
+                         const placeholderTranslation = element.getAttribute('data-' + currentLang);
+                         if(placeholderTranslation) {
+                             element.placeholder = placeholderTranslation;
+                         }
+                    } else if (element.classList.contains('menu-toggle')) {
+                        // Toggle butonunu atla
+                    }
+                    else {
+                        // İkon içeren elementlerde ikon etiketini koru
+                        const icon = element.querySelector('.fas, .fab');
+                        if (icon) {
+                            element.innerHTML = icon.outerHTML + ' ' + translation;
+                        } else {
+                            element.textContent = translation;
+                        }
+                    }
+                }
+            });
+
+            // Footer listelerindeki metinleri güncelle (<li> içindeki metin)
+            document.querySelectorAll('.footer-col li').forEach(li => {
+                 const translation = li.getAttribute('data-' + currentLang);
+                 if (translation) {
+                     li.textContent = translation;
+                 }
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Başlangıç dilini ayarla
+            updateHtmlLang();
+            
+            // Tüm sayfalar için menü linklerini tıkladığında mobil menüyü kapat
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    document.getElementById('navLinks').classList.remove('active');
+                });
+            });
+        });
+
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

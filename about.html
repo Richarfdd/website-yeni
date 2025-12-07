@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-tr="Hakkımızda | MarbleExport" data-en="About Us | MarbleExport">Hakkımızda | MarbleExport</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        /* Hakkımızda Sayfasına Özel Stiller */
+        .page-header {
+            background: linear-gradient(rgba(26, 26, 46, 0.8), rgba(26, 26, 46, 0.8)), url('https://picsum.photos/1920/500?random=2') no-repeat center center/cover;
+            padding: 150px 0 80px;
+            text-align: center;
+            color: var(--white);
+            margin-top: 67px;
+        }
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            color: var(--accent);
+        }
+        .about-content {
+            display: flex;
+            gap: 3rem;
+            align-items: center;
+        }
+        .about-image {
+            flex: 1;
+            min-height: 400px;
+            background: var(--primary);
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .about-text {
+            flex: 2;
+        }
+        .about-text h3 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+        .about-text p {
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+        }
+        /* Vizyon Misyon */
+        .vm-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+        .vm-card {
+            padding: 2rem;
+            border-radius: 10px;
+            border: 1px solid var(--light);
+            background: var(--light);
+        }
+        .vm-card i {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+        .vm-card h4 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 0.7rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container container">
+            <a href="index.html" class="logo">Marble<span>Export</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a></li>
+                <li><a href="about.html" class="active" data-tr="Hakkımızda" data-en="About">Hakkımızda</a></li>
+                <li><a href="products.html" data-tr="Ürünler" data-en="Products">Ürünler</a></li>
+                <li><a href="contact.html" data-tr="İletişim" data-en="Contact">İletişim</a></li>
+                <li><button class="lang-switch" onclick="toggleLanguage()">EN</button></li>
+            </ul>
+            <button class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <h1 data-tr="Şirket Profili ve Tarihçe" data-en="Company Profile and History">Şirket Profili ve Tarihçe</h1>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-tr="Hakkımızda" data-en="About Us">Hakkımızda</h2>
+            <p class="section-subtitle" data-tr="Mermer ticaretinde güven ve kalitenin adresi" data-en="The address of trust and quality in marble trade">Mermer ticaretinde güven ve kalitenin adresi</p>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 data-tr="Kuruluşumuzdan Bugüne" data-en="From Our Foundation to Today">Kuruluşumuzdan Bugüne</h3>
+                    <p data-tr="MarbleExport, 2004 yılında Afyonkarahisar'da, Türk doğal taşlarını uluslararası pazara taşımak misyonuyla kurulmuştur. Kuruluşumuzdan itibaren temel ilkemiz, müşterilerimize yüksek kaliteli mermeri en rekabetçi fiyatlarla sunmak olmuştur."
+                       data-en="MarbleExport was founded in 2004 in Afyonkarahisar with the mission of bringing Turkish natural stones to the international market. Our core principle since foundation has been to offer customers high-quality marble at the most competitive prices.">
+                       MarbleExport, 2004 yılında Afyonkarahisar'da, Türk doğal taşlarını uluslararası pazara taşımak misyonuyla kurulmuştur. Kuruluşumuzdan itibaren temel ilkemiz, müşterilerimize yüksek kaliteli mermeri en rekabetçi fiyatlarla sunmak olmuştur.
+                    </p>
+                    <p data-tr="Bugün, 50'den fazla ülkeye ihracat yaparak sektördeki lider konumumuzu koruyor ve yenilikçi çözümlerle pazarın ihtiyaçlarına cevap veriyoruz. Güçlü tedarik zincirimiz ve uzman lojistik ekibimiz sayesinde, büyük ölçekli projelerinizi sorunsuz bir şekilde yönetiyoruz."
+                       data-en="Today, we maintain our leading position in the sector by exporting to over 50 countries and responding to market needs with innovative solutions. Thanks to our strong supply chain and expert logistics team, we manage your large-scale projects flawlessly.">
+                       Bugün, 50'den fazla ülkeye ihracat yaparak sektördeki lider konumumuzu koruyor ve yenilikçi çözümlerle pazarın ihtiyaçlarına cevap veriyoruz. Güçlü tedarik zincirimiz ve uzman lojistik ekibimiz sayesinde, büyük ölçekli projelerinizi sorunsuz bir şekilde yönetiyoruz.
+                    </p>
+                </div>
+                <div class="about-image" style="background: url('https://picsum.photos/400/400?random=3') no-repeat center center/cover;"></div>
+            </div>
+
+            <div class="vm-grid">
+                <div class="vm-card">
+                    <i class="fas fa-eye"></i>
+                    <h4 data-tr="Vizyonumuz" data-en="Our Vision">Vizyonumuz</h4>
+                    <p data-tr="Doğal taş sektöründe küresel ölçekte tanınan, güvenilir ve sürdürülebilir bir marka olmak." data-en="To be a globally recognized, reliable, and sustainable brand in the natural stone sector.">Doğal taş sektöründe küresel ölçekte tanınan, güvenilir ve sürdürülebilir bir marka olmak.</p>
+                </div>
+                <div class="vm-card">
+                    <i class="fas fa-bullseye"></i>
+                    <h4 data-tr="Misyonumuz" data-en="Our Mission">Misyonumuz</h4>
+                    <p data-tr="Türkiye'nin en değerli mermerlerini, çevreye duyarlı yöntemlerle işleyerek dünya projelerine değer katmak." data-en="To add value to global projects by processing Turkey's most valuable marbles using environmentally conscious methods.">Türkiye'nin en değerli mermerlerini, çevreye duyarlı yöntemlerle işleyerek dünya projelerine değer katmak.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div style="text-align: center; padding: 20px; background: var(--primary); color: var(--text-light); border-top: 5px solid var(--accent-dark);">
+        [Footer kodu index.html ile aynıdır - Lütfen Kopyalayınız]
+    </div>
+
+    <script>[index.html'deki JavaScript kodunu buraya yapıştırın.]</script>
+</body>
+</html>

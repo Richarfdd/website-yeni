@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-tr="İletişim | MarbleExport" data-en="Contact Us | MarbleExport">İletişim | MarbleExport</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        /* İletişim Sayfasına Özel Stiller */
+        .page-header {
+            background: linear-gradient(rgba(26, 26, 46, 0.8), rgba(26, 26, 46, 0.8)), url('https://picsum.photos/1920/500?random=4') no-repeat center center/cover;
+            padding: 150px 0 80px;
+            text-align: center;
+            color: var(--white);
+            margin-top: 67px;
+        }
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            color: var(--accent);
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+        }
+        .contact-form {
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 10px;
+        }
+        .contact-form h3 {
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--primary);
+        }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 5px rgba(233, 69, 96, 0.3);
+        }
+        .contact-info-block {
+            padding: 2rem;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 10px;
+        }
+        .contact-info-block h3 {
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .info-item i {
+            font-size: 1.8rem;
+            color: var(--accent);
+        }
+        .info-item p {
+            margin: 0;
+        }
+        .map-container {
+            height: 400px;
+            background: #ccc;
+            margin-top: 3rem;
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: center;
+            line-height: 400px;
+            color: var(--primary);
+        }
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container container">
+            <a href="index.html" class="logo">Marble<span>Export</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a></li>
+                <li><a href="about.html" data-tr="Hakkımızda" data-en="About">Hakkımızda</a></li>
+                <li><a href="products.html" data-tr="Ürünler" data-en="Products">Ürünler</a></li>
+                <li><a href="contact.html" class="active" data-tr="İletişim" data-en="Contact">İletişim</a></li>
+                <li><button class="lang-switch" onclick="toggleLanguage()">EN</button></li>
+            </ul>
+            <button class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <h1 data-tr="Bize Ulaşın" data-en="Contact Us">Bize Ulaşın</h1>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-tr="Sorularınız mı Var?" data-en="Do You Have Questions?">Sorularınız mı Var?</h2>
+            <p class="section-subtitle" data-tr="Uzman ekibimizle hemen iletişime geçin" data-en="Contact our expert team immediately">Uzman ekibimizle hemen iletişime geçin</p>
+            
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <h3 data-tr="Hemen Teklif Alın" data-en="Get a Quote Now">Hemen Teklif Alın</h3>
+                    <form id="contactForm" onsubmit="sendMessage(event)">
+                        <div class="form-group">
+                            <label for="name" data-tr="Adınız Soyadınız" data-en="Your Name">Adınız Soyadınız</label>
+                            <input type="text" id="name" placeholder="" data-tr="Adınızı ve Soyadınızı Giriniz" data-en="Enter your Name and Surname" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-tr="E-posta Adresiniz" data-en="Your Email">E-posta Adresiniz</label>
+                            <input type="email" id="email" placeholder="" data-tr="E-posta adresinizi giriniz" data-en="Enter your email address" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-tr="Proje Detaylarınız" data-en="Your Project Details">Proje Detaylarınız</label>
+                            <textarea id="message" rows="6" placeholder="" data-tr="İhtiyaçlarınızı ve proje detaylarını yazınız" data-en="Write your needs and project details here" required></textarea>
+                        </div>
+                        <button type="submit" class="btn" data-tr="Gönder" data-en="Send">Gönder</button>
+                    </form>
+                </div>
+
+                <div class="contact-info-block">
+                    <h3 data-tr="İletişim Bilgileri" data-en="Contact Details">İletişim Bilgileri</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <p data-tr="Adres" data-en="Address">**Adres**</p>
+                            <p data-tr="Afyon OSB, Mermer Cad. No:123, Türkiye" 
+                               data-en="Afyon OIZ, Marble St. No:123, Turkey">
+                               Afyon OSB, Mermer Cad. No:123, Türkiye
+                            </p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                             <p data-tr="Telefon" data-en="Phone">**Telefon**</p>
+                             <p>+90 (272) 123 45 67</p>
+                        </div>
+                    </div>
+                     <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                             <p>**E-mail**</p>
+                             <p>info@marbleexport.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="far fa-clock"></i>
+                        <div>
+                            <p data-tr="Çalışma Saatleri" data-en="Working Hours">**Çalışma Saatleri**</p>
+                            <p data-tr="Pazartesi - Cuma: 08:00 - 18:00" data-en="Monday - Friday: 08:00 - 18:00">Pazartesi - Cuma: 08:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-container">
+                 <span data-tr="Harita Görünümü (Google Maps İframe)" data-en="Map View (Google Maps Iframe)">Harita Görünümü (Google Maps İframe)</span>
+            </div>
+        </div>
+    </section>
+
+    <div style="text-align: center; padding: 20px; background: var(--primary); color: var(--text-light); border-top: 5px solid var(--accent-dark);">
+        [Footer kodu index.html ile aynıdır - Lütfen Kopyalayınız]
+    </div>
+
+    <script>
+        // index.html'deki tüm JavaScript fonksiyonları buraya yapıştırılmalıdır.
+
+        function sendMessage(event) {
+            event.preventDefault(); // Sayfa yenilenmesini engelle
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+
+            if (name && email && message) {
+                // Burada sunucuya gönderme işlemi yapılır
+                alert(currentLang === 'tr' ? 'Mesajınız başarıyla gönderildi!' : 'Your message has been sent successfully!');
+                document.getElementById('contactForm').reset();
+            } else {
+                alert(currentLang === 'tr' ? 'Lütfen gerekli tüm alanları doldurunuz.' : 'Please fill in all required fields.');
+            }
+        }
+        
+        // ... (Diğer toggleLanguage, toggleMenu fonksiyonları index.html'den) ...
+    </script>
+</body>
+</html>
